@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a,b,c;
+    float r;
+    cout<<"inserisci una cifra intera: "<<endl;
+    cin>>a;
+    cout<<"inserisci una cifra intera: "<<endl;
+    cin>>b;
+    cout<<"inserisci una cifra intera: "<<endl;
+    cin>>c;
+    r=(a+b+c)/3;
+    cout<<"la media delle tue 3 cifre che hai inserito è"<<endl;
+    cout<<r;
+}
